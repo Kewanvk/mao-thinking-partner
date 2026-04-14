@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Claude Code local state
+.claude/
+
+# Personal notes / drafts
+NOTES.md
+TODO.md
+scratch/
+
+# Summary HTML (含个人信息，不发布到仓库)
+summary.html
